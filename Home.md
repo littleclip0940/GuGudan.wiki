@@ -120,6 +120,11 @@ for(int i=0; i<result.length; i++){
 
 
 
+--------------------------------------------------------------------
+
+> 이곳에 질문했음
+
+https://kin.naver.com/qna/detail.nhn?d1id=1&dirId=1040201&docId=309055547
 
 
 
